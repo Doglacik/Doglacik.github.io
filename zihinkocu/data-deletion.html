@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZihinKoçu veri silme adımları ve geliştiriciye veri silme talebi gönderme / ZihinKoçu data deletion instructions">
+  <title>ZihinKoçu — Veri silme talebi / Data deletion request</title>
+  <style>
+    :root{color-scheme:light;--background:#f6f4fc;--paper:#fff;--text:#231e34;--muted:#635b71;--accent:#6542c4;--border:#e7e1f2}
+    *{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    header,main,footer{max-width:820px;margin:auto}header{padding:26px 24px 8px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand{font-weight:800;font-size:22px;color:var(--text);text-decoration:none}.brand span{color:var(--accent)}
+    nav{display:flex;flex-wrap:wrap;gap:8px}nav a{padding:7px 12px;background:var(--paper);border:1px solid var(--border);border-radius:10px;font-size:14px;font-weight:650;text-decoration:none}
+    main{padding:12px 24px 24px}article{padding:clamp(20px,5vw,44px);margin-bottom:24px;border:1px solid var(--border);background:var(--paper);border-radius:22px;box-shadow:0 8px 26px #2e1e6710}
+    h1{font-size:clamp(27px,5vw,40px);line-height:1.15;letter-spacing:-.8px;margin:0 0 12px}h2{font-size:20px;line-height:1.35;margin:26px 0 8px}p{margin:8px 0 14px}
+    ul,ol{padding-left:24px}li{margin:6px 0}a{color:var(--accent);overflow-wrap:anywhere}.button{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--accent);color:white;font-weight:650;text-decoration:none}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.meta{color:var(--muted);font-size:14px}.note{padding:12px 16px;background:#f5f1ff;border-left:3px solid var(--accent);border-radius:0 10px 10px 0}
+    footer{padding:0 24px 30px;color:var(--muted);font-size:14px}@media(max-width:480px){header{padding:18px 16px 4px}main{padding:10px 12px}article{border-radius:16px}footer{padding:0 16px 24px}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">Zihin<span>Koçu</span></a>
+    <nav aria-label="Dil ve sayfalar / Language and pages">
+      <a href="#tr" lang="tr">Türkçe</a>
+      <a href="#en" lang="en">English</a>
+      <a href="./index.html">Gizlilik / Privacy</a>
+    </nav>
+  </header>
+  <main>
+    <article id="tr" lang="tr">
+      <h1>Veri silme talebi</h1>
+      <p class="meta">ZihinKoçu · Geliştirici: Aşkın Ceylan · 25 Aralık 2026</p>
+      <p>ZihinKoçu hesap oluşturma veya oturum açma gerektirmez. Oyun geçmişiniz ve profiliniz için geliştiriciye ait çevrim içi bir hesap ya da veri tabanı bulunmaz. Aşağıdaki yöntemlerle cihazınızdaki kayıtları silebilir veya destek kapsamında geliştirici tarafından işlenen verileriniz için silme talebinde bulunabilirsiniz.</p>
+      <h2>1. Cihazınızdaki verileri silin</h2>
+      <ol>
+        <li>ZihinKoçu'yu açın ve <strong>Ayarlar → Veri yönetimi → Verileri sıfırla</strong> seçeneğini kullanın.</li>
+        <li>Tüm uygulama yerel verilerini temizlemek için Android'de <strong>Ayarlar → Uygulamalar → ZihinKoçu → Depolama → Verileri temizle</strong> yolunu da kullanabilirsiniz. Menü adları cihazınıza göre değişebilir.</li>
+        <li>Daha önce dışa aktardığınız JSON yedek dosyalarını ve varsa cihaz veya bulut yedeklerini, sakladığınız konumdan ayrıca silin.</li>
+      </ol>
+      <p>Yerel kayıtlara isteğe bağlı kullanıcı adı, oyun sonuçları ve geçmişi, XP, jetonlar, hedefler, görevler, favoriler, başarılar ve tercihler dahildir. Bu veriler kullanıcı silene kadar cihazında saklanır. Dışa aktarılan yedekler ayrı kopyalardır.</p>
+      <p class="note"><strong>Dikkat:</strong> Yerel kayıtları silmek ilerlemenizi kaybetmenize neden olabilir; bu işlemi yalnızca silmek istediğinizde yapın.</p>
+      <h2>2. Geliştiriciye veri silme talebi gönderin</h2>
+      <ol>
+        <li>Geliştiriciye <a href="mailto:doglacik@gmail.com">doglacik@gmail.com</a> adresinden e-posta gönderin.</li>
+        <li>Konu satırına “ZihinKoçu Veri Silme Talebi” yazın. Silinmesini istediğiniz destek yazışmalarını veya bilgileri açıklayın; önceki yazışmaların hangi e-posta adresiyle yapıldığını belirtin.</li>
+        <li>Gerekli doğrulamanın ardından, silinebilen ilgili verilerinizle ilgili talebiniz işleme alınır. Gereksiz kişisel veya hassas bilgi, şifre ya da JSON yedek dosyası göndermeyin.</li>
+      </ol>
+      <p><a class="button" href="mailto:doglacik@gmail.com?subject=ZihinKo%C3%A7u%20Veri%20Silme%20Talebi">E-posta ile silme talebi gönder</a></p>
+      <h2>3. Silinen ve saklanan veriler</h2>
+      <ul>
+        <li><strong>Yerel uygulama verileri:</strong> cihazınızda silinir; geliştiricinin kendi sunucusunda saklanan bir oyun veya profil kaydı yoktur.</li>
+        <li><strong>Destek yazışmaları:</strong> e-posta adresiniz, iletiniz ve ilettiğiniz bilgiler talebinizi yanıtlamak amacıyla işlenir. Destek talebi kapandıktan sonra, yasal saklama zorunluluğu bulunmadıkça en fazla 6 ay saklanır ve ardından silinir. Geçerli bir silme talebi üzerine silinebilen kayıtlar bu süre dolmadan da silinir.</li>
+        <li><strong>Yasal saklama zorunluluğu:</strong> silinemeyen bilgilerin saklanması gerekirse, yalnızca ilgili yasal yükümlülüğün gerektirdiği kapsam ve süre boyunca saklanır.</li>
+      </ul>
+      <h2>4. Google reklam ve tanılama verileri</h2>
+      <p>Google AdMob ve ilgili Google servislerinin kendi sistemlerinde işlediği reklam, tanılama ve cihaz tanımlayıcıları geliştiricinin yerel kayıtlarından ayrıdır. ZihinKoçu'daki sıfırlama işlemi veya geliştiriciye gönderilen e-posta bu verileri Google'ın sistemlerinden doğrudan silmez. Google'ın <a href="https://policies.google.com/privacy">Gizlilik Politikası</a>, <a href="https://myaccount.google.com/data-and-privacy">veri ve gizlilik denetimleri</a> ile telefonunuzun reklam kimliği denetimlerini kullanabilirsiniz. Google'ın kendi saklama kuralları bu verilere uygulanır.</p>
+      <p>Ayrıntılar için <a href="./index.html">ZihinKoçu Gizlilik Politikası</a>.</p>
+    </article>
+    <article id="en" lang="en">
+      <h1>Data deletion request</h1>
+      <p class="meta">ZihinKoçu · Developer: Aşkın Ceylan · 25 December 2026</p>
+      <p>ZihinKoçu does not require account creation or sign-in. There is no developer-operated online account or database for your game history or profile. You can delete on-device records or request deletion of information processed by the developer for support purposes as described below.</p>
+      <h2>1. Delete on-device data</h2>
+      <ol>
+        <li>Open ZihinKoçu and go to <strong>Settings → Data management → Reset data</strong>.</li>
+        <li>To clear all local app data, you can also use Android <strong>Settings → Apps → ZihinKoçu → Storage → Clear data</strong>. Menu names may vary by device.</li>
+        <li>Separately delete previously exported JSON files and any device or cloud backup copies from the locations where you stored them.</li>
+      </ol>
+      <p>Local records include an optional username, game results and history, XP, coins, goals, tasks, favorites, achievements and preferences. Records remain on-device until you delete them. Exported backups are separate copies.</p>
+      <p class="note"><strong>Note:</strong> Deleting local records can remove your progress. Do this only if you want to delete it.</p>
+      <h2>2. Request deletion from the developer</h2>
+      <ol>
+        <li>Email the developer at <a href="mailto:doglacik@gmail.com">doglacik@gmail.com</a>.</li>
+        <li>Use the subject “ZihinKoçu Data Deletion Request”. Describe the support correspondence or information you want deleted and identify the email address used in your previous correspondence.</li>
+        <li>Following any necessary verification, your request concerning eligible data will be processed. Do not send passwords, unnecessary sensitive information or JSON backup files.</li>
+      </ol>
+      <p><a class="button" href="mailto:doglacik@gmail.com?subject=ZihinKo%C3%A7u%20Data%20Deletion%20Request">Send a deletion request by email</a></p>
+      <h2>3. Data deleted and retention</h2>
+      <ul>
+        <li><strong>Local app data:</strong> deleted on your device; the developer does not keep game or profile records on a personal server.</li>
+        <li><strong>Support correspondence:</strong> your email address, messages and information you provide are used to respond to your request. Once a support request is closed, correspondence is kept for no more than six months unless retention is legally required, after which it is deleted. Eligible records are also deleted earlier in response to a valid deletion request.</li>
+        <li><strong>Legally required retention:</strong> if information must be retained, it will be kept only for the scope and duration of the applicable legal obligation.</li>
+      </ul>
+      <h2>4. Google advertising and diagnostic data</h2>
+      <p>Advertising, diagnostic and device identifier data processed by Google AdMob and related Google services in their own systems is separate from the developer's local records. Resetting ZihinKoçu or emailing the developer does not directly delete this data from Google's systems. See Google's <a href="https://policies.google.com/privacy">Privacy Policy</a>, <a href="https://myaccount.google.com/data-and-privacy">data and privacy controls</a>, and your phone's advertising ID controls. Google's own retention practices apply to this data.</p>
+      <p>For further details, see the <a href="./index.html#en">ZihinKoçu Privacy Policy</a>.</p>
+    </article>
+  </main>
+  <footer>© 2026 Aşkın Ceylan · ZihinKoçu · <a href="mailto:doglacik@gmail.com">doglacik@gmail.com</a></footer>
+</body>
+</html>
